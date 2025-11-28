@@ -13,7 +13,7 @@ origins = [
     "http://localhost:5173",
     "http://localhost:4173",
     # TODO: replace with your actual Netlify URL, e.g.:
-    # "https://stockpredictor-ui.netlify.app",
+    "https://that-stock-predictor.netlify.app",
 ]
 
 app.add_middleware(
